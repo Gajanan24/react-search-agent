@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+
+# uv lock file (optional, depends on your preference for committing lock files)
+uv.lock
+
+# Byte-compiled Python files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Test/coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+.env
